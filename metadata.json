@@ -1,0 +1,10 @@
+{
+  "name": "BC Agate Explorer",
+  "description": "An interactive map of British Columbia showing agate-rich locations, mineral data, historical claims, and active exploration permits.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "maps"
+  ]
+}
