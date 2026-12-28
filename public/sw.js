@@ -1,4 +1,4 @@
-const CACHE_NAME = 'bc-agate-explorer-v1';
+const CACHE_NAME = 'bc-agate-explorer-v0.0.2';
 const APP_SHELL = ['./', './index.html', './manifest.json', './icon.svg'];
 
 self.addEventListener('install', (event) => {
